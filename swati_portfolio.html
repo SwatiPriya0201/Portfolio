@@ -1,0 +1,952 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Swati Priya - Quality Control (IPQC) Professional Portfolio">
+    <title>Swati Priya - IPQC Professional Portfolio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #2c3e50;
+            --secondary: #3498db;
+            --accent: #e74c3c;
+            --light: #f8f9fa;
+            --text: #333;
+            --border: #ddd;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--text);
+            background-color: #f5f5f5;
+        }
+
+        /* Navigation */
+        header {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+            color: white;
+            padding: 20px 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        nav {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: white;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 25px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            transition: opacity 0.3s;
+            position: relative;
+        }
+
+        .nav-links a:hover {
+            opacity: 0.8;
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -5px;
+            left: 0;
+            background: white;
+            transition: width 0.3s;
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%);
+            color: #000;
+            padding: 80px 20px;
+            text-align: center;
+            min-height: 600px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .hero-content {
+            max-width: 900px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 30px;
+        }
+
+        .hero-image {
+            flex: 0 0 auto;
+        }
+
+        .profile-pic {
+            width: 250px;
+            height: 250px;
+            border-radius: 50%;
+            border: 6px solid white;
+            object-fit: cover;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+            transition: transform 0.3s;
+        }
+
+        .profile-pic:hover {
+            transform: scale(1.05);
+        }
+
+        .hero-text {
+            flex: 1;
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .hero-text h1,
+        .hero-text h2,
+        .hero-text p,
+        .hero-text a,
+        .hero-info,
+        .hero-info div {
+            color: #000 !important;
+        }
+
+        .hero h1 {
+            font-size: 56px;
+            margin: 0;
+            font-weight: 700;
+            letter-spacing: 1px;
+            color: #000;
+            text-shadow: none;
+        }
+
+        .hero h2 {
+            font-size: 24px;
+            font-weight: 500;
+            margin: 0;
+            color: #000;
+            text-shadow: none;
+        }
+
+        .hero h2.subtitle {
+            font-size: 16px;
+            font-weight: 400;
+            margin: 0;
+            color: #333;
+            text-shadow: none;
+        }
+
+        .hero-info {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 10px;
+            margin-bottom: 30px;
+            flex-wrap: wrap;
+            width: 100%;
+            color: #000;
+        }
+
+        .info-item {
+            font-size: 15px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            color: #000;
+            text-shadow: none;
+        }
+
+        .download-btn {
+            display: inline-block;
+            background: #e74c3c;
+            color: white !important;
+            padding: 14px 40px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+            font-size: 16px;
+            white-space: nowrap;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+        }
+
+        .download-btn:hover {
+            background: #c0392b;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 12px rgba(0,0,0,0.3);
+            color: white;
+        }
+
+        .btn-secondary {
+            display: inline-block;
+            background: #3498db;
+            color: white !important;
+            padding: 14px 40px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+            font-size: 16px;
+            white-space: nowrap;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+        }
+
+        .btn-secondary:hover {
+            background: #2980b9;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 12px rgba(0,0,0,0.3);
+            color: white;
+        }
+
+        .button-group {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 30px;
+            width: 100%;
+        }
+
+        /* Container */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Section Styling */
+        section {
+            padding: 60px 20px;
+            background: white;
+            margin-bottom: 20px;
+        }
+
+        section:nth-child(even) {
+            background: var(--light);
+        }
+
+        .section-title {
+            font-size: 32px;
+            margin-bottom: 40px;
+            color: var(--primary);
+            border-bottom: 3px solid var(--secondary);
+            padding-bottom: 10px;
+            display: inline-block;
+        }
+
+        /* Experience */
+        .experience-item {
+            background: white;
+            padding: 25px;
+            margin-bottom: 25px;
+            border-left: 4px solid var(--secondary);
+            border-radius: 5px;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .experience-item:hover {
+            transform: translateX(5px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .experience-item h3 {
+            color: var(--secondary);
+            margin-bottom: 5px;
+        }
+
+        .experience-item .company {
+            font-weight: bold;
+            color: var(--primary);
+            margin-bottom: 5px;
+        }
+
+        .experience-item .period {
+            color: #666;
+            font-size: 14px;
+            margin-bottom: 10px;
+        }
+
+        .experience-item ul {
+            margin-left: 20px;
+            color: #555;
+        }
+
+        .experience-item li {
+            margin-bottom: 8px;
+        }
+
+        /* Projects */
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin-bottom: 40px;
+        }
+
+        .project-card {
+            background: white;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+        }
+
+        .project-card h3 {
+            color: var(--secondary);
+            margin-bottom: 10px;
+            font-size: 18px;
+        }
+
+        .project-card p {
+            color: #555;
+            line-height: 1.6;
+            margin-bottom: 15px;
+        }
+
+        .skills-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .skill-tag {
+            background: var(--secondary);
+            color: white;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 13px;
+        }
+
+        /* Education */
+        .education-item {
+            background: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 5px;
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 15px;
+            align-items: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+
+        .education-item h4 {
+            color: var(--secondary);
+            font-size: 16px;
+        }
+
+        .education-item p {
+            font-size: 14px;
+            color: #666;
+        }
+
+        .score {
+            background: var(--secondary);
+            color: white;
+            padding: 8px 15px;
+            border-radius: 5px;
+            font-weight: bold;
+            text-align: center;
+        }
+
+        /* Certifications */
+        .cert-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+
+        .cert-card {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            border-top: 3px solid var(--accent);
+        }
+
+        .cert-card h4 {
+            color: var(--primary);
+            margin-bottom: 8px;
+            font-size: 16px;
+        }
+
+        .cert-card p {
+            color: #666;
+            font-size: 13px;
+        }
+
+        /* Skills */
+        .skills-section {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .skill-category {
+            background: white;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+
+        .skill-category h3 {
+            color: var(--secondary);
+            margin-bottom: 15px;
+            font-size: 18px;
+            border-bottom: 2px solid var(--secondary);
+            padding-bottom: 10px;
+        }
+
+        .skill-item {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-bottom: 10px;
+        }
+
+        .skill-badge {
+            background: #e8f4f8;
+            color: var(--primary);
+            padding: 6px 12px;
+            border-radius: 15px;
+            font-size: 13px;
+            font-weight: 500;
+        }
+
+        /* Contact */
+        .contact-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            max-width: 900px;
+            margin: 0 auto 50px;
+        }
+
+        .contact-card {
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            text-align: center;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            border-top: 3px solid var(--secondary);
+        }
+
+        .contact-card-icon {
+            font-size: 32px;
+            margin-bottom: 15px;
+        }
+
+        .contact-card h4 {
+            color: var(--secondary);
+            margin-bottom: 10px;
+            font-size: 16px;
+        }
+
+        .contact-card a {
+            color: var(--text);
+            text-decoration: none;
+            font-size: 16px;
+            font-weight: bold;
+            transition: color 0.3s;
+            display: block;
+            word-break: break-all;
+        }
+
+        .contact-card a:hover {
+            color: var(--secondary);
+        }
+
+        .contact-card p {
+            color: #666;
+            font-size: 13px;
+            margin-top: 8px;
+        }
+
+        /* Footer */
+        footer {
+            background: var(--primary);
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero {
+                padding: 60px 20px;
+                min-height: auto;
+            }
+
+            .hero-content {
+                gap: 20px;
+            }
+
+            .hero h1 {
+                font-size: 32px;
+            }
+
+            .hero h2 {
+                font-size: 18px;
+            }
+
+            .hero h2.subtitle {
+                font-size: 14px;
+            }
+
+            .profile-pic {
+                width: 180px;
+                height: 180px;
+            }
+
+            .hero-info {
+                gap: 15px;
+            }
+
+            .section-title {
+                font-size: 24px;
+            }
+
+            .nav-links {
+                gap: 15px;
+                font-size: 14px;
+            }
+
+            .education-item {
+                grid-template-columns: 1fr;
+            }
+
+            .project-card {
+                padding: 15px;
+            }
+        }
+
+        @media (max-width: 600px) {
+            header {
+                padding: 15px 0;
+            }
+
+            nav {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            .nav-links {
+                flex-direction: column;
+                gap: 10px;
+                text-align: center;
+            }
+
+            .hero {
+                padding: 40px 15px;
+                min-height: auto;
+            }
+
+            .hero-content {
+                gap: 15px;
+            }
+
+            .profile-pic {
+                width: 150px;
+                height: 150px;
+            }
+
+            .hero h1 {
+                font-size: 24px;
+            }
+
+            .hero h2 {
+                font-size: 16px;
+            }
+
+            .hero h2.subtitle {
+                font-size: 13px;
+            }
+
+            .info-item {
+                font-size: 12px;
+            }
+
+            .download-btn {
+                padding: 10px 20px;
+                font-size: 14px;
+            }
+
+            .button-group {
+                gap: 10px;
+            }
+        }
+
+        @media print {
+            .nav-links, .download-btn, .button-group {
+                display: none !important;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <header>
+        <nav>
+            <div class="logo">Swati Priya</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#certifications">Certifications</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <div class="hero-image">
+                <img src="photo.png" alt="Swati Priya" class="profile-pic">
+            </div>
+            
+            <div class="hero-text">
+                <h1>Swati Priya</h1>
+                <h2>Quality Control (IPQC) Professional</h2>
+                <h2 class="subtitle">B. Pharmacy | Pharmaceutical Manufacturing</h2>
+                
+                <div class="hero-info">
+                    <div class="info-item">📍 Mehsana, Gujarat</div>
+                    <div class="info-item">📞 9430501401</div>
+                    <div class="info-item">✉ swatipriya0201@gmail.com</div>
+                </div>
+
+                <div class="button-group">
+                    <a href="Resume.pdf" class="download-btn" download>⬇ Download Resume</a>
+                    <a href="https://linkedin.com/in/swatipriya2003" class="btn-secondary" target="_blank">💼 LinkedIn Profile</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Professional Summary -->
+    <section>
+        <div class="container">
+            <h2 class="section-title">Professional Summary</h2>
+            <p style="font-size: 16px; line-height: 1.8; color: #555;">
+                Aspiring IPQC Executive with hands-on exposure to pharmaceutical manufacturing and quality systems through industrial training. Experienced in performing in-process quality checks, monitoring critical process parameters, ensuring compliance with GMP and SOP requirements, and maintaining batch documentation. Committed to delivering high-quality pharmaceutical products through effective quality control practices and continuous learning in regulated manufacturing environments.
+            </p>
+        </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience">
+        <div class="container">
+            <h2 class="section-title">Work Experience</h2>
+
+            <div class="experience-item">
+                <h3>Jr. QC Executive</h3>
+                <div class="company">Arnav Research Laboratory, Mehsana, Gujarat</div>
+                <div class="period">November 2025 – Present</div>
+                <ul>
+                    <li>Performed sampling and testing of raw materials as per SOPs and specifications</li>
+                    <li>Conducted analysis of raw materials and finished products using UV-Visible Spectrophotometer</li>
+                    <li>Performed finished product analysis and recorded test results accurately</li>
+                    <li>Prepared, maintained, and reviewed laboratory documentation including analytical reports, logbooks, and test records in compliance with GMP/GLP</li>
+                    <li>Ensured proper handling, calibration, and routine maintenance of laboratory instruments</li>
+                    <li>Followed standard operating procedures (SOPs), safety guidelines, and quality standards during all testing activities</li>
+                    <li>Assisted in investigating out-of-specification (OOS) results and supported routine quality control operations</li>
+                </ul>
+            </div>
+
+            <div class="experience-item">
+                <h3>Research Associate Intern</h3>
+                <div class="company">Arnav Research Laboratory, Mehsana, Gujarat</div>
+                <div class="period">Internship (2025)</div>
+                <ul>
+                    <li>Completed rotational training across 5 departments: Oral Tablet Manufacturing, Oral Liquid Production, Veterinary Medicine, Quality Control (QC), and Quality Assurance (QA) & Packaging</li>
+                    <li>Gained practical exposure to GMP-compliant pharmaceutical manufacturing environments and standard operating procedures (SOPs)</li>
+                    <li>Assessed and recognized by Production Manager (N.G. Prajapati) as honest, intelligent, and sincere with excellent analytical skills</li>
+                    <li>Developed working knowledge of batch documentation, in-process quality checks, and packaging line operations</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects">
+        <div class="container">
+            <h2 class="section-title">Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <h3>Development and Evaluation of Anti-Tanning Soap Formulation</h3>
+                    <p><strong>Ingredients:</strong> Potato Extract & Honey</p>
+                    <p>Formulated a herbal anti-tanning soap incorporating potato (Solanum tuberosum) extract and honey as key active ingredients, leveraging their natural depigmenting, antioxidant, and moisturizing properties.</p>
+                    <p>Conducted physicochemical evaluations including pH determination, foam index, cleansing ability, skin irritation test, moisture content, and organoleptic properties to assess product quality and safety.</p>
+                    <p><strong>Results:</strong> Demonstrated excellent skin compatibility, satisfactory cleansing action, and significant reduction in melanin-induced tanning, establishing it as a promising natural alternative to synthetic cosmetics.</p>
+                    <div class="skills-list">
+                        <span class="skill-tag">Herbal Extraction</span>
+                        <span class="skill-tag">Cosmetic Formulation</span>
+                        <span class="skill-tag">Physicochemical Evaluation</span>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <h3>Formulation and Evaluation of Diclofenac Sustained Release Tablets</h3>
+                    <p><strong>Polymers Used:</strong> HPMC K100M, Carbopol 934</p>
+                    <p>Developed sustained release tablets of Diclofenac Sodium using hydrophilic polymers as matrix-forming agents to achieve controlled drug release over an extended period and improve patient compliance.</p>
+                    <p>Performed pre-formulation studies including drug-excipient compatibility (FTIR), bulk density, angle of repose, compressibility index, and post-compression evaluations.</p>
+                    <p><strong>Achievement:</strong> Optimized formulation achieved controlled drug release over 12 hours, meeting USP dissolution specifications, demonstrating reduced dosing frequency and improved bioavailability.</p>
+                    <div class="skills-list">
+                        <span class="skill-tag">Tablet Formulation</span>
+                        <span class="skill-tag">Drug Release Kinetics</span>
+                        <span class="skill-tag">In-vitro Dissolution</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills -->
+    <section>
+        <div class="container">
+            <h2 class="section-title">Technical Skills</h2>
+            <div class="skills-section">
+                <div class="skill-category">
+                    <h3>Core QC Skills</h3>
+                    <div class="skill-item">
+                        <span class="skill-badge">GMP & cGMP Compliance</span>
+                        <span class="skill-badge">Line Clearance</span>
+                        <span class="skill-badge">Process Verification</span>
+                    </div>
+                    <div class="skill-item">
+                        <span class="skill-badge">In-Process Quality Control (IPQA)</span>
+                        <span class="skill-badge">Sampling & Inspection</span>
+                    </div>
+                    <div class="skill-item">
+                        <span class="skill-badge">Batch Manufacturing Record</span>
+                        <span class="skill-badge">Deviation Handling</span>
+                    </div>
+                    <div class="skill-item">
+                        <span class="skill-badge">Good Documentation Practices</span>
+                        <span class="skill-badge">Process Monitoring</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Soft Skills & Tools</h3>
+                    <div class="skill-item">
+                        <span class="skill-badge">Communication</span>
+                        <span class="skill-badge">Team Collaboration</span>
+                    </div>
+                    <div class="skill-item">
+                        <span class="skill-badge">Problem Solving</span>
+                        <span class="skill-badge">Time Management</span>
+                    </div>
+                    <div class="skill-item">
+                        <span class="skill-badge">MS Excel</span>
+                        <span class="skill-badge">MS Word</span>
+                        <span class="skill-badge">MS PowerPoint</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education -->
+    <section id="education">
+        <div class="container">
+            <h2 class="section-title">Education</h2>
+            
+            <div class="education-item">
+                <div>
+                    <h4>B. Pharmacy</h4>
+                    <p>Sagar Institute of Pharmacy & Technology, Bhopal (M.P)</p>
+                </div>
+                <div>
+                    <p><strong>Duration:</strong> 2021 – 2025</p>
+                </div>
+                <div class="score">CGPA: 8.18</div>
+            </div>
+
+            <div class="education-item">
+                <div>
+                    <h4>Higher Secondary (12th)</h4>
+                    <p>The Jaintpur Public School, Muzaffarpur, Bihar</p>
+                </div>
+                <div>
+                    <p><strong>Year:</strong> 2021</p>
+                </div>
+                <div class="score">67%</div>
+            </div>
+
+            <div class="education-item">
+                <div>
+                    <h4>Secondary (10th)</h4>
+                    <p>Prabhat Tara School, Muzaffarpur, Bihar</p>
+                </div>
+                <div>
+                    <p><strong>Year:</strong> 2019</p>
+                </div>
+                <div class="score">63.5%</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications -->
+    <section id="certifications">
+        <div class="container">
+            <h2 class="section-title">Certifications</h2>
+            <div class="cert-grid">
+                <div class="cert-card">
+                    <h4>Healthcare Management Certification</h4>
+                    <p><strong>Issuer:</strong> Great Learning Academy</p>
+                    <p style="margin-top: 8px; font-size: 12px;">Online | Trainee</p>
+                </div>
+
+                <div class="cert-card">
+                    <h4>Safe Administration of Medicines – NTDs</h4>
+                    <p><strong>Focus:</strong> Neglected Tropical Diseases</p>
+                    <p style="margin-top: 8px; font-size: 12px;">Online Certification | Certified Learner</p>
+                </div>
+
+                <div class="cert-card">
+                    <h4>Edible Plant Vaccines for Oral Immunization</h4>
+                    <p><strong>Type:</strong> Certification Program</p>
+                    <p style="margin-top: 8px; font-size: 12px;">Certified Learner</p>
+                </div>
+
+                <div class="cert-card">
+                    <h4>DBT Sponsored Popular Lecture Series</h4>
+                    <p><strong>Provider:</strong> Department of Biotechnology</p>
+                    <p style="margin-top: 8px; font-size: 12px;">Attendee</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <p style="font-size: 16px; margin-bottom: 40px; text-align: center; color: #666;">Feel free to reach out to me for any opportunities or queries.</p>
+            
+            <div class="contact-cards">
+                <!-- Phone -->
+                <div class="contact-card">
+                    <div class="contact-card-icon">📞</div>
+                    <h4>Phone</h4>
+                    <a href="tel:9430501401">9430501401</a>
+                    <p>Call me anytime</p>
+                </div>
+
+                <!-- Email -->
+                <div class="contact-card">
+                    <div class="contact-card-icon">✉</div>
+                    <h4>Email</h4>
+                    <a href="mailto:swatipriya0201@gmail.com">swatipriya0201@gmail.com</a>
+                    <p>Get back to you soon</p>
+                </div>
+
+                <!-- LinkedIn -->
+                <div class="contact-card">
+                    <div class="contact-card-icon">💼</div>
+                    <h4>LinkedIn</h4>
+                    <a href="https://linkedin.com/in/swatipriya2003" target="_blank">Connect on LinkedIn</a>
+                    <p>View my full profile</p>
+                </div>
+            </div>
+
+            <!-- Print & Download Buttons -->
+            <div style="text-align: center; margin-top: 50px;">
+                <div style="display: flex; gap: 15px; justify-content: center; flex-wrap: wrap;">
+                    <a href="Resume.pdf" class="download-btn" download>📥 Download Resume</a>
+                    <button onclick="window.print()" class="btn-secondary">🖨 Print Portfolio</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Swati Priya. All rights reserved.</p>
+            <p style="margin-top: 10px; font-size: 14px;">Quality Control Professional | Pharmaceutical Manufacturing Specialist</p>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+
+        // Active navigation link on scroll
+        window.addEventListener('scroll', () => {
+            let current = '';
+            const sections = document.querySelectorAll('section');
+            
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                if (pageYOffset >= sectionTop - 100) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            document.querySelectorAll('.nav-links a').forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href').slice(1) === current) {
+                    link.style.opacity = '0.6';
+                } else {
+                    link.style.opacity = '1';
+                }
+            });
+        });
+    </script>
+</body>
+</html>
